@@ -1,0 +1,15 @@
+<script>document.querySelectorAll('.copy-btn').forEach(btn=> {
+        btn.addEventListener('click', ()=> {
+                const sel=btn.getAttribute('data-copy');
+                const el=document.querySelector(sel);
+                if( !el) return;
+                const text=el.textContent.trim();
+
+                navigator.clipboard.writeText(text).then(()=> {
+                        const prev=btn.innerHTML;
+                        btn.innerHTML='<i class="bi bi-check2"></i>';
+                        setTimeout(()=> btn.innerHTML=prev, 1000);
+                    });
+            });
+    });
+</script>@endsection

@@ -1,0 +1,128 @@
+/* Base Layout (Assuming Bootstrap is loaded for row/col) */
+body {
+    background-color: #f0f2f5;
+}
+
+.customer-detail-page {
+    /* Ensures the header sits nicely above the card */
+    margin-top: 20px;
+}
+
+/* --- Header Styling --- */
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    /* Puts the title and edit button far apart */
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.form-header h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0;
+    color: #333;
+}
+
+/* --- Detail Card Styling --- */
+.detail-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+    background-color: #f9fafb;
+    /* Light header background */
+    font-weight: 600;
+    color: #4a5568;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    font-size: 1rem;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Detail Group (Label and Value Pair) */
+.detail-group {
+    margin-bottom: 20px;
+}
+
+.detail-group label {
+    font-size: 0.9rem;
+    color: #6b7280;
+    /* Grey label */
+    margin-bottom: 3px;
+    display: block;
+    /* Ensures label is on its own line */
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.detail-value {
+    font-size: 1rem;
+    color: #333;
+    /* Darker value text */
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    /* Light line under the value */
+    margin: 0;
+    font-weight: 400;
+}
+
+/* --- Special Fields --- */
+
+/* Notes/Description box style */
+.detail-notes-box {
+    background-color: #f7f7f7;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    padding: 10px;
+    white-space: pre-wrap;
+    /* Preserves formatting */
+    min-height: 120px;
+    /* Makes it look like the original form's textarea */
+    color: #333;
+    font-size: 1rem;
+}
+
+/* Photo field */
+.customer-photo {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #eee;
+}
+
+/* Status Badge (reused from your table CSS) */
+.status {
+    padding: 4px 10px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+.status.active {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+/* Add other status styles (e.g., Suspended, Blocked) here if needed */
+/*
+.status.suspended {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+.status.blocked {
+    background-color: #fef3c7; 
+    color: #b45309; 
+}
+*/

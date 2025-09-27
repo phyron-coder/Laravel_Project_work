@@ -1,0 +1,17 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class CustomersController extends Controller
+{
+    public function index()
+    {
+        return view('admin.customers.customers_list');
+    }
+    public function ShowCreate()
+    {
+        return view('admin.customers.customers_create');
+    }
+}

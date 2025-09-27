@@ -1,0 +1,115 @@
+/* Base Layout */
+body {
+    background-color: #f0f2f5;
+}
+
+.customer-detail-page {
+    margin-top: 20px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Profile Header */
+.profile-header {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.profile-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e5e7eb;
+    background-color: #fff;
+}
+
+/* Info Card */
+.detail-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    margin-top: 25px;
+}
+
+.card-header {
+    background-color: #fafbfc;
+    font-weight: 600;
+    color: #4a5568;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    font-size: 1rem;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.detail-group {
+    margin-bottom: 18px;
+}
+
+.detail-group label {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-bottom: 5px;
+    display: block;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.detail-value {
+    font-size: 1rem;
+    color: #333;
+    padding: 8px 0;
+    margin: 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Notes Box */
+.detail-notes-box {
+    background-color: #f7f7f7;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 12px;
+    white-space: pre-wrap;
+    min-height: 100px;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+/* Status Badge */
+.status {
+    padding: 4px 12px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+.status.active {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.status.inactive {
+    background-color: #e5e7eb;
+    color: #374151;
+}
+
+/* Responsive */
+@media (max-width: 767.98px) {
+    .customer-detail-page {
+        padding: 0 15px;
+    }
+
+    .profile-photo {
+        width: 100px;
+        height: 100px;
+    }
+}

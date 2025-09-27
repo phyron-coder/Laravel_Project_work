@@ -1,0 +1,154 @@
+/* Base styling for the page */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f5f7;
+}
+
+/* Main Content Wrapper (ADJUST THIS TO MATCH YOUR NAVBAR WIDTH) */
+.main-content {
+    /* Example offset for a 250px wide left navbar */
+    margin-left: 250px;
+    padding: 30px;
+
+    box-sizing: border-box;
+}
+
+/* --- Header & Search/Filter Styling --- */
+
+.customer-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.customer-list-header h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.header-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.search-box,
+.filter-dropdown {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    padding: 10px 15px 10px 40px;
+    /* Space for the icon */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 300px;
+    font-size: 14px;
+    background-color: white;
+}
+
+/* Positioning and styling for the Font Awesome icon inside the search box */
+.search-box i {
+    position: absolute;
+    left: 15px;
+    color: #999;
+    font-size: 16px;
+    /* Font Awesome icons are sized with font-size */
+}
+
+.filter-dropdown select {
+    appearance: none;
+    padding: 10px 35px 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Positioning and styling for the Font Awesome icon inside the filter dropdown */
+.filter-dropdown i {
+    position: absolute;
+    right: 15px;
+    pointer-events: none;
+    color: #333;
+    font-size: 12px;
+}
+
+
+/* --- Table Styling --- */
+
+.customer-table-container {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    color: #374151;
+}
+
+/* Table Header */
+thead th {
+    background-color: #f9fafb;
+    color: #6b7280;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+/* Status Badges */
+.status {
+    padding: 4px 10px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: capitalize;
+    display: inline-block;
+}
+
+.status.active {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.status.suspended {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* Actions Column (View, Edit, Delete) */
+.actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+/* Styling the Font Awesome icons for the actions column */
+.actions i {
+    cursor: pointer;
+    color: #6b7280;
+    font-size: 16px;
+    /* Adjust size for the table */
+    transition: color 0.2s;
+}
+
+.actions i:hover {
+    color: #3b82f6;
+}

@@ -1,0 +1,138 @@
+/* Base Layout */
+body {
+    background-color: #f0f2f5;
+}
+
+.customer-detail-page {
+    margin-top: 20px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 24px;
+    /* space between profile + details */
+}
+
+/* Sidebar (Left) */
+.profile-sidebar {
+    flex: 0 0 300px;
+    /* fixed width column */
+    max-width: 340px;
+}
+
+.profile-header {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e5e7eb;
+    background-color: #fff;
+}
+
+/* Profile texts */
+.profile-sidebar h4 {
+    font-weight: 600;
+    color: #333;
+}
+
+.profile-sidebar p {
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+/* Right column */
+.profile-content {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+/* Detail Card */
+.detail-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.detail-card .card-header {
+    background-color: #fafbfc;
+    font-weight: 600;
+    color: #4a5568;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    font-size: 1.1rem;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Fields */
+.detail-group {
+    margin-bottom: 18px;
+}
+
+.detail-group label {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 5px;
+    display: block;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.detail-value {
+    font-size: 1rem;
+    color: #333;
+    padding: 8px 0;
+    margin: 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Notes */
+.detail-notes-box {
+    background-color: #f7f7f7;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 12px;
+    min-height: 100px;
+    color: #333;
+    font-size: .95rem;
+}
+
+/* Status */
+.status {
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.status.active {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.status.inactive {
+    background-color: #e5e7eb;
+    color: #374151;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+    .customer-detail-page {
+        flex-direction: column;
+    }
+
+    .profile-sidebar {
+        max-width: 100%;
+    }
+}
